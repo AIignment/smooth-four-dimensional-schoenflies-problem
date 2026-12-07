@@ -4,7 +4,7 @@ type: step
 program: "smooth-four-dimensional-schoenflies-problem"
 title: "Map barriers, subcases & attack frontier for Smooth Four-Dimensional Schoenflies Problem"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/smooth-four-dimensional-schoenflies-problem/#st
 tags:
   - agihome/step
   - agihome/program/smooth-four-dimensional-schoenflies-problem
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Smooth Four-Dimensional Schoenflies Problem
 
-Program: [[programs/smooth-four-dimensional-schoenflies-problem/index|Smooth Four-Dimensional Schoenflies Problem]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/smooth-four-dimensional-schoenflies-problem/index|Smooth Four-Dimensional Schoenflies Problem]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 

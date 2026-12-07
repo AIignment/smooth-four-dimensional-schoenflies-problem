@@ -26,7 +26,7 @@ Determine whether every smooth embedding of S^3 in S^4 is smoothly unknotted; eq
 ## Steps
 
 - [[programs/smooth-four-dimensional-schoenflies-problem/pm-149-formalize|Formalize Smooth Four-Dimensional Schoenflies Problem in Lean 4]] `verified` · w20
-- [[programs/smooth-four-dimensional-schoenflies-problem/pm-149-frontier|Map barriers, subcases & attack frontier for Smooth Four-Dimensional Schoenflies Problem]] `verified` · w30
+- [[programs/smooth-four-dimensional-schoenflies-problem/pm-149-frontier|Map barriers, subcases & attack frontier for Smooth Four-Dimensional Schoenflies Problem]] `open` · w30
 
 <!-- agihome:end -->
 
