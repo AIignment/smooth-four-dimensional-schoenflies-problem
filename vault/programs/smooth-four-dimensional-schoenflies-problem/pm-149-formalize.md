@@ -6,7 +6,7 @@ title: "Formalize Smooth Four-Dimensional Schoenflies Problem in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/smooth-four-dimensional-schoenflies-problem/#step-pm-149-formalize"
